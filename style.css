@@ -1,0 +1,29 @@
+ body {
+  font-family: 'Poppins', sans-serif;
+  background: #343638;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  background: white;
+  text-align: center;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+  width: 80%;
+  max-width: 400px;
+}
+
+h1 {
+  color: #191942;
+  margin-bottom: 15px;
+}
+
+p {
+  color: #383737;
+  font-size: 16px;
+}
